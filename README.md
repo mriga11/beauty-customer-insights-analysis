@@ -2,7 +2,7 @@
 
 An independent marketing analytics project exploring product popularity, customer ratings, pricing and review feedback for selected beauty product listings on Sephora. The project uses Excel, Power Query and Tableau Public to translate historical data into actionable marketing recommendations.
 
-## Executive summary
+
 ## Tableau Dashboard Preview
 
 ![Tableau Dashboard](dashboard.png)
@@ -12,6 +12,7 @@ An independent marketing analytics project exploring product popularity, custome
 
 [View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/mriga.khera/viz/BeautyProductCustomerInsightsonSephoraIndependentAnalyticsCaseStudy/Dashboard2)
 | Product and review metrics | Result |
+## Executive summary
 | --- | ---: |
 | Selected product listings | 15 |
 | Brands represented | 12 |
